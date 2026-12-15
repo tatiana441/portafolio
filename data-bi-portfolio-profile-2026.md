@@ -52,7 +52,7 @@ Documento la correspondencia de campos entre sistemas de selección, valido perm
 
 SGS Colombia S.A.S. · Contrato de prestación de servicios
 
-Geomechanics and Wells Monitoring Analyst   |   diciembre de 2022 – marzo de 2025
+Geomechanics and Wells Monitoring Analyst   |   diciembre de 2022 – diciembre de 2025
 
 Monitoreé en tiempo real los datos geomecánicos de más de 50 pozos en el Piedemonte, Akacias, Castilla y Chichimene, con seguimiento simultáneo de hasta cuatro pozos mediante EcoAGE.
 
